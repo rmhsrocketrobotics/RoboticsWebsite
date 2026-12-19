@@ -78,7 +78,7 @@ class DesktopFooter extends HTMLElement {
 <p id="bottom-emoji">
     ☮️❤️🤖<br>
     <a id="bottomEmail" style="text-align: left; padding: 2%;"
-    href="mailto:contact@rmhsroboticsteam.com">contact@rmhsroboticsteam.com</a>
+    href="mailto:rmhs.robotics.team@gmail.com">rmhs.robotics.team@gmail.com</a>
 </p>
 </footer>
         `;
@@ -92,7 +92,7 @@ class MobileFooter extends HTMLElement {
 <p id="bottom-emoji" style="justify-content: center;">☮️❤️🤖</p>
     <p id="bottom-emoji" style="justify-content: center;">
     <a id="bottomEmail" style="text-align: ceneter; padding: 2%;"
-    href="mailto:contact@rmhsroboticsteam.com">contact@rmhsroboticsteam.com</a>
+    href="mailto:rmhs.robotics.team@gmail.com">rmhs.robotics.team@gmail.com</a>
     </p>
 
 </footer>
